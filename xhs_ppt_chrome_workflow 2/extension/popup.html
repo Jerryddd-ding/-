@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>小红书 PPT 工作流</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>小红书 PPT 工作流</h1>
+        <span id="status">检查中</span>
+      </header>
+
+      <label>
+        主题
+        <input id="topic" value="PPT封面改造" />
+      </label>
+
+      <label>
+        受众
+        <input id="audience" value="职场新人" />
+      </label>
+
+      <label>
+        形式
+        <select id="format">
+          <option value="carousel">图文轮播</option>
+          <option value="before-after">前后对比</option>
+          <option value="template">模板拆解</option>
+          <option value="note">单图笔记</option>
+        </select>
+      </label>
+
+      <button id="generate">一键生成文案和配图</button>
+      <button id="openCreator">打开小红书发布页</button>
+      <button id="importToPage">一键导入到发布页</button>
+
+      <section id="result" hidden>
+        <h2>生成结果</h2>
+        <p id="title"></p>
+        <textarea id="caption" readonly></textarea>
+        <div id="images"></div>
+        <button id="copyTitle">复制标题</button>
+        <button id="copyCaption">复制正文</button>
+      </section>
+
+      <section class="publish-box">
+        <h2>Spider_XHS 发布</h2>
+        <label>
+          Cookie
+          <textarea id="cookies" placeholder="粘贴你自己的小红书 Cookie；未配置 Spider_XHS 时只能 dry-run 检查"></textarea>
+        </label>
+        <label class="check">
+          <input id="confirmPublish" type="checkbox" />
+          我已检查标题、正文和图片，确认发布到自己的小红书账号
+        </label>
+        <button id="dryRunPublish">检查发布数据</button>
+        <button id="publishNow" class="danger">确认调用 Spider_XHS 发布</button>
+      </section>
+
+      <p class="hint">最终发布前请人工确认内容。插件不会绕过平台规则。</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "小红书 PPT 工作流",
+  "version": "0.2.0",
+  "description": "一键生成、导入并确认发布 PPT 小红书内容。",
+  "action": {
+    "default_title": "小红书 PPT 工作流",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage", "tabs", "activeTab", "scripting", "clipboardWrite"],
+  "host_permissions": [
+    "http://127.0.0.1:8765/*",
+    "https://www.xiaohongshu.com/*",
+    "https://creator.xiaohongshu.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://creator.xiaohongshu.com/*", "https://www.xiaohongshu.com/*"],
+      "js": ["content_script.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

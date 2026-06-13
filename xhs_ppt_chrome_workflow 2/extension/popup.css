@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 360px;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif;
+  color: #20232a;
+  background: #fafafa;
+}
+
+main {
+  padding: 16px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+h2 {
+  margin: 16px 0 8px;
+  font-size: 14px;
+}
+
+#status {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #eceff3;
+  font-size: 12px;
+}
+
+label {
+  display: block;
+  margin: 10px 0;
+  font-size: 12px;
+  color: #5f6673;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  margin-top: 6px;
+  border: 1px solid #d8dbe2;
+  border-radius: 8px;
+  padding: 9px 10px;
+  font: inherit;
+  background: white;
+}
+
+textarea {
+  min-height: 180px;
+  resize: vertical;
+  line-height: 1.45;
+}
+
+#cookies {
+  min-height: 74px;
+  font-size: 12px;
+}
+
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-top: 10px;
+  background: #eb3448;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button + button {
+  background: #272b33;
+}
+
+button.danger {
+  background: #b4232d;
+}
+
+.publish-box {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.35;
+}
+
+.check input {
+  width: auto;
+  margin: 2px 0 0;
+}
+
+#images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+#images img {
+  width: 100%;
+  border: 1px solid #e3e4e8;
+  border-radius: 6px;
+}
+
+.hint {
+  margin: 12px 0 0;
+  color: #7a808c;
+  font-size: 12px;
+  line-height: 1.45;
+}
